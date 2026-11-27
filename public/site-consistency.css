@@ -125,3 +125,12 @@ footer,.footer{background:#fff;border-top:1px solid var(--border,var(--b,var(--g
 .sources-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
 .sources-section h2,.sources-section h3{font-family:'Space Grotesk',sans-serif}
 @media(max-width:680px){.sources-grid{grid-template-columns:1fr}}
+
+/* v11.18 article grid: collapse the 2-column article layout on tablets/phones.
+   Many article templates shipped .al{grid-template-columns:1fr 300px} with no mobile
+   override, which squeezed the article body to 0-32px wide below ~700px. */
+@media(max-width:900px){.al{grid-template-columns:minmax(0,1fr)!important;gap:32px!important}.al>aside .sb,.sb{position:static!important}.rg{grid-template-columns:1fr!important}}
+@media(max-width:600px){.kn{padding:12px}.kni{min-width:45%;border-right:none!important;padding:10px 8px}}
+/* v11.18: grid children default to min-width:auto, so one wide table stretched the whole column past the viewport */
+.article-body,.al>*,article.ab,.ab{min-width:0}
+.article-body table,.ab table{max-width:100%}

@@ -47,6 +47,9 @@
 /ai-prompts/index.html     /ai-prompts/                301
 /articles                  /articles/                  301
 /articles/index.html       /articles/                  301
+/site-visit-checklist      /site-visit-checklist/      301
+/site-visit-checklist/index.html /site-visit-checklist/ 301
+/updates                   /updates/                   301
 /index.html                /                           301
 
 /articles/construction-cost-ahmedabad-2025/   /articles/construction-cost-ahmedabad-2026/   301
@@ -68,6 +71,5 @@
 /articles/2025/2bhk-interior-cost-bangalore-2025/  /articles/2bhk-interior-cost-bangalore-2026/  301
 /articles/2025/modular-kitchen-price-india-2025/   /articles/modular-kitchen-price-india-2026/   301
 
-# Legacy removed pages still appearing in search — send home
-/ad-landing/     /    301
-/ad-landing      /    301
+# v11.18: /ad-landing/ -> / 301 removed. Redirecting a previously flagged URL to the homepage
+# risks spreading the Google Ads 'Compromised site' classification. /ad-landing/ now returns 404.

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gharkabudget.com/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,19 +14,19 @@
   </url>
   <url>
     <loc>https://gharkabudget.com/methodology/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gharkabudget.com/ai-prompts/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://gharkabudget.com/articles/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://gharkabudget.com/emi/</loc>
-    <lastmod>2026-05-04</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://gharkabudget.com/home-loan-eligibility/</loc>
-    <lastmod>2026-05-04</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
@@ -80,19 +80,19 @@
   </url>
   <url>
     <loc>https://gharkabudget.com/emi-vs-rent/</loc>
-    <lastmod>2026-05-07</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://gharkabudget.com/prepay-vs-sip/</loc>
-    <lastmod>2026-05-08</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.92</priority>
   </url>
   <url>
     <loc>https://gharkabudget.com/balance-transfer/</loc>
-    <lastmod>2026-05-14</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
@@ -172,7 +172,7 @@
   </url>
   <url>
     <loc>https://gharkabudget.com/articles/gst-on-construction-materials-2026/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -184,7 +184,7 @@
   </url>
   <url>
     <loc>https://gharkabudget.com/articles/new-fy-2026-27-construction-costs/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.88</priority>
   </url>
@@ -310,7 +310,7 @@
   </url>
   <url>
     <loc>https://gharkabudget.com/articles/how-to-read-contractor-boq/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
   </url>
@@ -362,7 +362,7 @@
   </url>
   <url>
     <loc>https://gharkabudget.com/articles/construction-cost-delhi-ncr-2026/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -464,7 +464,7 @@
   </url>
   <url>
     <loc>https://gharkabudget.com/articles/1000-sqft-house-construction-cost-2026/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -506,7 +506,7 @@
   </url>
 <url>
 <loc>https://gharkabudget.com/updates/</loc>
-<lastmod>2026-07-12</lastmod>
+<lastmod>2026-11-27</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.55</priority>
 </url>
@@ -546,4 +546,28 @@
 <changefreq>monthly</changefreq>
 <priority>0.82</priority>
 </url>
+  <url>
+    <loc>https://gharkabudget.com/articles/rbi-repo-rate-hike-home-loan-emi-2026/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://gharkabudget.com/articles/delhi-ncr-construction-ban-2026-27/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://gharkabudget.com/articles/cement-steel-price-tracker-2026/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://gharkabudget.com/site-visit-checklist/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.60</priority>
+  </url>
 </urlset>
