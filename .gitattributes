@@ -1,6 +1,0 @@
-# Normalise line endings so CRLF churn never masks real diffs (v11.18)
-* text=auto eol=lf
-*.jpg binary
-*.png binary
-*.woff2 binary
-*.ico binary
