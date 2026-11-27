@@ -1,0 +1,19 @@
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: *
+Allow: /
+
+Disallow: /.git/
+Disallow: /.env
+Disallow: /config/
+Disallow: /backup/
+Disallow: /articles/_template.html
+
+Sitemap: https://gharkabudget.com/sitemap.xml
